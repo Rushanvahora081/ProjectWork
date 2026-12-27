@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compliance Support for Research Analysts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">
+        <img src="assests/Search-logo.svg" alt="logo">
+        <div class="brand_text">Logo</div>
+      </div>
+
+      <div class="navigation" id="site-navigation">
+        <ul class="navigation_list">
+          <li><a href=""><img class="navigation_icon" src="assests/mdi_home.svg" alt="">Home</a></li>
+          <li><a href=""><img class="navigation_icon" src="assests/mdi_about.png" alt="">About Us</a></li>
+          <li><a href=""><img class="navigation_icon" src="assests/mdi_tag.png" alt="">Our Services</a></li>
+          <li><a href=""><img class="navigation_icon" src="assests/mdi_tag.png" alt="">Pricing</a></li>
+          <li><a href=""><img class="navigation_icon" src="assests/mdi_qa.png" alt="">FAQ</a></li>
+          <li><a href=""><img class="navigation_icon" src="assests/mdi_contact.png" alt="">Contact</a></li>
+        </ul>
+        <a class="navigation__contact" href="#contact">Contact Us</a>
+      </div>
+
+      <button class="button button-contact">
+        <span class="button-contact__icon" aria-hidden="true"></span>
+        Contact Us
+      </button>
+
+      <button class="menu_toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <div class="hero_content">
+        <div class="line_ui"><img src="assests/Vector.svg" alt="Line_vector"></div>
+        <h1 class="hero_title">Simplifying <span class="hero_highlight">Compliance</span> For Research Analysts</h1>
+        <p class="hero_description">Stay Focused On Your Insights—We’ll Handle The Compliance. Our Expert <br> Solutions Ensure Your Research Practices Meet Every Regulatory <br>Requirement With Confidence And Ease</p>
+        <div class="hero_benefits">
+          <div class="hero_benefit"><img src="assests/check.svg" alt="check">End-to-end Compliance Support</div>
+          <div class="hero_benefit"><img src="assests/check.svg" alt="check">Regulatory Filings Made Simple</div>
+          <div class="hero_benefit"><img src="assests/check.svg" alt="check">Tailored Solutions For Independent Analysts & Firms</div>
+        </div>
+
+        <div class="hero_actions">
+          <button class="button button-primary">Get Started</button>
+          <button class="button button-secondary">Book a Consultation</button>
+        </div>
+      </div>
+
+      <div class="hero_visual">
+        <img src="assests/main_girl.svg" alt="main-left-image">
+        <div class="hero_rating" aria-label="4.8 client rating">
+          <strong>4.8</strong>
+          <span>★★★★★<small>Clients Rating</small></span>
+        </div>
+        <div class="hero_professionals">
+          <strong>250+</strong>
+          <span>Professionals</span>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="arrow-ui-sec"><img src="assests/arrow-2.svg" alt=""></div>
+    <div class="hero_secondary">
+      <div class="hero_secondary_title_des">
+        <div class="arrow_ui"><img src="assests/path20605.png" alt="arrow_ui"></div>
+        <h1 class="hero_secondary_title">Why <span class="hero_secondary_highlight">Compliance Matters</span> For Research Analysts</h1>
+        <p class="hero_secondary_description">In Today’s Regulatory Environment, Even a Small Oversight Can Lead To <br> Penalties, Reputational Risks, And Loss of Client Trust. We Help Research <br> Analysts And Firms Navigate Complex Compliance Requirements So They <br> Can Focus On Delivering High-Quality Research Without Worry.
+        </p>
+      </div>
+      
+      <div class="hero_secondary_visual_des">
+        <img class="hero_secondary_img" src="assests/hero_secondary_img.svg" alt="secondary-right-image">
+
+        <div class="hero_secondary_des_section">
+          <div class="hero_features">
+            <img src="assests/Mask group.svg" alt="MaskGroup">
+            <div class="detail">
+              <h1>Regulatory Clarity</h1>
+              <p>We Decode Complex Compliance Rules Into Simple, Actionable Steps.</p>
+            </div>
+          </div>
+          <div class="hero_features">
+            <img src="assests/Mask group-2.svg" alt="MaskGroup">
+            <div class="detail">
+              <h1>Hassle-Free Filings Clarity</h1>
+              <p>From Registration To Ongoing Reporting—We Manage It End-To-End.</p>
+            </div>
+          </div>
+          <div class="hero_features">
+            <img src="assests/Mask group-3.png" alt="MaskGroup">
+            <div class="detail">
+              <h1>Risk Protection</h1>
+              <p>Stay Ahead Of Audits, Inspections, And Compliance Gaps  With Proactive Support.</p>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <script>
+    const menuToggle = document.querySelector('.menu_toggle');
+    const navigation = document.querySelector('.navigation');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+      navigation.classList.toggle('navigation--open', !isOpen);
+    });
+  </script>
+</body>
+</html>
